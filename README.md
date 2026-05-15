@@ -40,4 +40,3 @@ ONLINE ASSIGNMENT SUBMISSION SYSTEM
 * Search and filter options for assignments
 * Mobile-friendly design for easy access
 
-
